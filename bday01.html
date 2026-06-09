@@ -1,0 +1,1127 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Happy Birthday My Cute Little Princess</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-container": "#cee7f0",
+                "primary": "#78555e",
+                "on-secondary-container": "#516870",
+                "on-tertiary-fixed-variant": "#444655",
+                "on-secondary-fixed": "#061e25",
+                "outline-variant": "#d3c3c5",
+                "tertiary-fixed-dim": "#c5c5d8",
+                "tertiary-fixed": "#e1e1f5",
+                "tertiary-container": "#dbdbef",
+                "on-secondary-fixed-variant": "#344a52",
+                "error-container": "#ffdad6",
+                "on-primary-fixed": "#2d141c",
+                "on-tertiary-container": "#5e6070",
+                "on-primary-fixed-variant": "#5e3e47",
+                "surface-container": "#ededf4",
+                "on-tertiary": "#ffffff",
+                "on-error-container": "#93000a",
+                "on-surface-variant": "#4f4446",
+                "on-primary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "inverse-on-surface": "#f0f0f7",
+                "secondary-fixed": "#cee7f0",
+                "outline": "#817476",
+                "background": "#f9f9ff",
+                "surface-container-lowest": "#ffffff",
+                "surface-dim": "#d9d9e0",
+                "surface-container-low": "#f3f3fa",
+                "secondary-fixed-dim": "#b2cad3",
+                "on-primary-container": "#7a5761",
+                "on-background": "#191c20",
+                "inverse-primary": "#e7bbc6",
+                "surface-bright": "#f9f9ff",
+                "on-error": "#ffffff",
+                "tertiary": "#5c5d6e",
+                "on-tertiary-fixed": "#191b29",
+                "inverse-surface": "#2e3036",
+                "secondary": "#4b626a",
+                "primary-fixed": "#ffd9e2",
+                "primary-fixed-dim": "#e7bbc6",
+                "surface-container-highest": "#e2e2e9",
+                "surface-container-high": "#e7e8ee",
+                "surface": "#f9f9ff",
+                "surface-tint": "#78555e",
+                "on-surface": "#191c20",
+                "surface-variant": "#e2e2e9",
+                "primary-container": "#ffd1dc",
+                "error": "#ba1a1a"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-padding": "32px",
+                "gutter": "24px",
+                "section-gap": "64px",
+                "base": "8px"
+        },
+        "fontFamily": {
+                "headline-md": [
+                        "Noto Serif"
+                ],
+                "body-lg": [
+                        "Plus Jakarta Sans"
+                ],
+                "body-md": [
+                        "Plus Jakarta Sans"
+                ],
+                "label-sm": [
+                        "Plus Jakarta Sans"
+                ],
+                "headline-lg": [
+                        "Noto Serif"
+                ],
+                "caveat": [
+                        "Caveat", "cursive"
+                ]
+        },
+        "fontSize": {
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "0.03em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+  body {
+    background-color: theme('colors.background');
+    background-image: radial-gradient(circle at top left, rgba(255, 217, 226, 0.4), transparent 60%),
+                      radial-gradient(circle at bottom right, rgba(206, 231, 240, 0.4), transparent 60%),
+                      radial-gradient(circle at center, rgba(255, 255, 255, 0.8), transparent 70%);
+    background-attachment: fixed;
+    transition: background-color 2s ease;
+  }
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px rgba(120, 85, 94, 0.15), inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+    50% { transform: translateY(-30px) rotate(-5deg) scale(1.05); }
+  }
+  .animate-float-slow {
+    animation: float-slow 8s ease-in-out infinite;
+  }
+  
+  @keyframes particle-drift {
+    0% { transform: translateY(100vh) translateX(-20px) rotate(0deg); opacity: 0; }
+    20% { opacity: 0.8; }
+    80% { opacity: 0.8; }
+    100% { transform: translateY(-20vh) translateX(20px) rotate(360deg); opacity: 0; }
+  }
+  .particle {
+    position: absolute;
+    pointer-events: none;
+    animation: particle-drift linear infinite;
+    z-index: 0;
+  }
+
+  /* Tape Texture */
+  .tape {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-2deg);
+    width: 80px;
+    height: 25px;
+    background-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    backdrop-filter: blur(2px);
+    z-index: 20;
+    border-radius: 2px;
+  }
+  .tape::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.2) 50%, transparent 100%);
+    pointer-events: none;
+  }
+
+  /* Magical Event Overlay */
+  #magical-overlay {
+    transition: opacity 2s ease, background-color 2s ease;
+  }
+  .typewriter-text {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid theme('colors.primary-fixed');
+    width: 0;
+    animation: typing 4s steps(50, end) forwards, blink 1s step-end infinite;
+    text-shadow: 0 0 20px theme('colors.primary-fixed');
+  }
+  @keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+  }
+  @keyframes blink {
+    from, to { border-color: transparent }
+    50% { border-color: theme('colors.primary-fixed') }
+  }
+  
+  /* Mobile Fix for Typewriter */
+  @media (max-width: 768px) {
+    .typewriter-text {
+      white-space: normal;
+      border-right: none;
+      width: 100%;
+      animation: fadeInText 3s ease-in forwards !important;
+      opacity: 0;
+    }
+  }
+  @keyframes fadeInText {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes smoke-rise {
+    0% { transform: translateY(0) scale(1); opacity: 0.8; }
+    100% { transform: translateY(-100px) scale(3); opacity: 0; }
+  }
+  .smoke {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+    filter: blur(8px);
+    animation: smoke-rise 3s ease-out forwards;
+    pointer-events: none;
+  }
+
+  /* Starry Night */
+  .starry-night {
+    background: linear-gradient(to bottom, #0f172a, #1e1b4b, #312e81);
+    position: relative;
+    overflow: hidden;
+  }
+  .star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle infinite alternate;
+  }
+  @keyframes twinkle {
+    0% { opacity: 0.2; transform: scale(0.8); }
+    100% { opacity: 1; transform: scale(1.2); box-shadow: 0 0 10px white; }
+  }
+  .lantern {
+    position: absolute;
+    width: 20px;
+    height: 30px;
+    background: #fbbf24;
+    border-radius: 4px 4px 2px 2px;
+    box-shadow: 0 0 20px #f59e0b, inset 0 -5px 10px #b45309;
+    animation: float-up linear infinite;
+    bottom: -50px;
+  }
+  @keyframes float-up {
+    0% { transform: translateY(0) translateX(0) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-120vh) translateX(50px) rotate(20deg); opacity: 0; }
+  }
+  
+  /* Loading Screen */
+  #loading-screen {
+    position: fixed;
+    inset: 0;
+    background: theme('colors.background');
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 1s ease, visibility 1s ease;
+  }
+  #loading-screen.hidden-loading {
+    opacity: 0;
+    visibility: hidden;
+  }
+  
+  /* Progress Bar */
+  .progress-container {
+    width: 100%;
+    background: theme('colors.surface-variant');
+    border-radius: 9999px;
+    overflow: hidden;
+    height: 12px;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, theme('colors.primary'), theme('colors.primary-fixed'));
+    width: 0%;
+    transition: width 2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Breathing Glow */
+  @keyframes breathe-glow {
+    0%, 100% { box-shadow: 0 0 20px rgba(255, 217, 226, 0.3); }
+    50% { box-shadow: 0 0 40px rgba(255, 217, 226, 0.7); }
+  }
+  .breathing-glow {
+    animation: breathe-glow 4s ease-in-out infinite;
+  }
+
+  /* Cursor Heart */
+  .cursor-heart {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    font-size: 20px;
+    animation: float-away 1s ease-out forwards;
+  }
+  @keyframes float-away {
+    0% { transform: scale(1) translateY(0); opacity: 1; }
+    100% { transform: scale(0) translateY(-50px); opacity: 0; }
+  }
+
+  /* Vinyl Spin & Equalizer */
+  @keyframes spin-vinyl {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  .vinyl-spin {
+    animation: spin-vinyl 4s linear infinite;
+  }
+  
+  @keyframes eq {
+    0% { height: 8px; }
+    100% { height: 32px; }
+  }
+  .music-bars.playing span:nth-child(1) { animation: eq 1s ease-in-out infinite alternate; animation-delay: 0.1s;}
+  .music-bars.playing span:nth-child(2) { animation: eq 1.2s ease-in-out infinite alternate; animation-delay: 0.3s;}
+  .music-bars.playing span:nth-child(3) { animation: eq 0.8s ease-in-out infinite alternate; animation-delay: 0.0s;}
+  .music-bars.playing span:nth-child(4) { animation: eq 1.1s ease-in-out infinite alternate; animation-delay: 0.2s;}
+  .music-bars span {
+    transition: height 0.3s ease;
+  }
+
+  /* 3D Parallax & Magic Dust Effects */
+  .magic-dust {
+    position: absolute;
+    pointer-events: none;
+    z-index: 45;
+    animation: dust-fade 1s ease-out forwards;
+    border-radius: 50%;
+  }
+  @keyframes dust-fade {
+    0% { transform: scale(1) translateY(0); opacity: 0.8; }
+    100% { transform: scale(0) translateY(-30px); opacity: 0; }
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+    transition: transform 0.1s ease-out; /* Smooth follow */
+  }
+  .parallax-layer {
+    transform: translateZ(40px); /* Makes content "pop" out of the screen */
+  }
+
+  .paper-texture {
+    background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/></filter><rect width="100" height="100" filter="url(%23noise)" opacity="0.05"/></svg>');
+  }
+
+  .writing-anim {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 2px solid currentColor;
+    animation: writing 3s steps(40) forwards, blinkCursor 0.5s step-end infinite;
+  }
+  @keyframes writing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+  @keyframes blinkCursor {
+    from, to { border-color: transparent; }
+    50% { border-color: currentColor; }
+  }
+</style>
+</head>
+<body class="text-on-background min-h-screen flex flex-col relative overflow-x-hidden">
+
+<audio id="bg-music" src="Until_I_Found_You.mp3" loop preload="auto"></audio>
+
+<div id="loading-screen" class="hidden-loading">
+<div class="text-6xl animate-bounce mb-8">😴</div>
+<h2 class="font-headline-lg text-primary text-2xl mb-4">Waking up the magic...</h2>
+<div class="w-64 max-w-[80vw]">
+<div class="progress-container shadow-inner">
+<div class="progress-bar" id="loading-progress" style="width: 100%;"></div>
+</div>
+</div>
+</div>
+<div class="fixed top-[-10%] left-[-10%] w-[60%] h-[60%] rounded-full bg-primary-container opacity-40 blur-[120px] pointer-events-none z-[-1] animate-float-slow"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-secondary-container opacity-40 blur-[120px] pointer-events-none z-[-1] animate-float"></div>
+<div class="fixed inset-0 pointer-events-none z-0" id="particles-container">
+<span class="particle text-primary-fixed-dim" style="left: 10%; animation-duration: 15s; font-size: 24px;">✨</span>
+<span class="particle text-primary/30" style="left: 30%; animation-duration: 22s; font-size: 32px;">💖</span>
+<span class="particle text-secondary-fixed" style="left: 60%; animation-duration: 18s; font-size: 20px;">⭐</span>
+<span class="particle text-primary-fixed-variant" style="left: 80%; animation-duration: 25s; font-size: 28px;">💕</span>
+<span class="particle text-primary/40" style="left: 45%; animation-duration: 20s; font-size: 26px;">✨</span>
+</div>
+<nav class="fixed top-0 w-full bg-white/20 backdrop-blur-2xl border-b border-white/50 shadow-[0_4px_30px_rgba(120,85,94,0.1)] z-50 transition-all duration-300">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-3 md:py-4 w-full max-w-7xl mx-auto z-50 gap-3 md:gap-0">
+  <div class="flex justify-between w-full md:w-auto items-center">
+    <div class="font-headline-md text-2xl md:text-headline-md text-primary dark:text-primary-fixed italic drop-shadow-sm">Happy Bday Ashmeera</div>
+    <div class="flex md:hidden items-center gap-4 text-primary dark:text-primary-fixed-dim">
+      <span id="nav-music-btn-mobile" class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform drop-shadow-md" style="font-variation-settings: 'FILL' 1;">music_note</span>
+      <span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform drop-shadow-md" style="font-variation-settings: 'FILL' 1;">settings_heart</span>
+    </div>
+  </div>
+  <div class="flex overflow-x-auto hide-scrollbar w-full md:w-auto gap-6 md:gap-8 items-center pb-2 md:pb-0 text-sm md:text-base">
+    <a class="shrink-0 text-primary dark:text-primary-fixed font-bold border-b-2 border-primary hover:text-primary hover:scale-105 transition-all duration-300 font-body-lg text-body-lg" href="#our-story">Our Story</a>
+    <a class="shrink-0 text-on-surface-variant/80 dark:text-on-surface-variant/60 hover:text-primary hover:scale-105 transition-all duration-300 font-body-lg text-body-lg" href="#gallery">Gallery</a>
+    <a class="shrink-0 text-on-surface-variant/80 dark:text-on-surface-variant/60 hover:text-primary hover:scale-105 transition-all duration-300 font-body-lg text-body-lg" href="#love-notes">Love Notes</a>
+    <a class="shrink-0 text-on-surface-variant/80 dark:text-on-surface-variant/60 hover:text-primary hover:scale-105 transition-all duration-300 font-body-lg text-body-lg" href="#timeline">Timeline</a>
+    <a class="shrink-0 text-on-surface-variant/80 dark:text-on-surface-variant/60 hover:text-primary hover:scale-105 transition-all duration-300 font-body-lg text-body-lg" href="#surprise">The Surprise</a>
+  </div>
+  <div class="hidden md:flex items-center gap-4 text-primary dark:text-primary-fixed-dim">
+    <span id="nav-music-btn" class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform drop-shadow-md" style="font-variation-settings: 'FILL' 1;">music_note</span>
+    <span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform drop-shadow-md" style="font-variation-settings: 'FILL' 1;">settings_heart</span>
+  </div>
+</div>
+</nav>
+<main class="flex-grow pt-32 pb-16 px-gutter md:px-16 max-w-7xl mx-auto w-full flex flex-col gap-section-gap relative z-10">
+<section class="min-h-[85vh] flex flex-col items-center justify-center text-center relative rounded-[2.5rem] overflow-hidden glass-panel p-container-padding shadow-2xl breathing-glow" id="our-story">
+<div class="absolute inset-0 bg-gradient-to-b from-primary-fixed/30 via-transparent to-surface/50 z-0"></div>
+<div class="relative z-10 flex flex-col items-center gap-10 max-w-4xl mx-auto">
+<div class="w-72 h-72 md:w-[450px] md:h-[450px] rounded-full flex items-center justify-center relative animate-float-slow">
+<div class="absolute inset-0 bg-primary-fixed/40 rounded-full blur-3xl z-[-1] animate-pulse"></div>
+<div class="absolute inset-0 border-4 border-white/60 rounded-full scale-105 z-[-1]"></div>
+<img alt="A luxurious and aesthetic pink birthday cake with soft cream textures, topped with cherries, strawberries, and tiny edible flowers. It has glowing candles with realistic warm flames. Soft pastel icing details, dreamy cinematic lighting, 8k resolution, magical atmosphere." class="w-full h-full object-cover rounded-full border-8 border-white/80 shadow-[0_0_40px_rgba(255,217,226,0.8)] object-center relative z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfgK4TsZ-K9ciMijH4bW-InYCK-L6bxX-ZXspHI3ZVYOeDZfv8dxmV9EL6iUk9YXAttuSvP_I1M1GUXf2XiCcLTppZ6wrtuVnUDX1o6NnGQen7orzu0YdxrzvG-l5Prs7qn2wmBym0udv2hnUVbVFOy7Z_vP9aLQAzpBTiyHHp5JHsxYEI1_6Fp3TFtTI6o2JHCXk-BVotVMG9iaEt7gXMh-Cq-nsJxjdFSTLbNG_0rOItrmBM0fSUwkavsGmxvtbnVKKdxaPe7w">
+<div class="absolute -bottom-8 -right-8 text-6xl animate-bounce drop-shadow-lg z-20 cursor-pointer" onclick="alert('Secret Message: I love you more than words can say! 💙')" title="Click for a secret message!">💙</div>
+</div>
+<div class="space-y-6">
+<h1 class="font-headline-lg text-headline-lg text-primary drop-shadow-lg leading-tight">
+          Happy Birthday My Cute Little Princess 💖
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto text-xl tracking-wide">
+            You made my world brighter, softer, and happier ✨
+          </p>
+</div>
+<button class="group relative px-10 py-5 bg-gradient-to-r from-primary to-secondary text-white rounded-full shadow-[0_0_30px_rgba(120,85,94,0.4)] hover:shadow-[0_0_50px_rgba(120,85,94,0.6)] transition-all duration-500 border-2 border-white/50 hover:scale-110 overflow-hidden mt-4" id="blow-candles-btn">
+<div class="absolute inset-0 bg-white/30 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<span class="relative font-label-sm text-lg tracking-widest uppercase flex items-center gap-3 drop-shadow-md">
+            Blow The Candles ✨
+          </span>
+</button>
+</div>
+</section>
+<section class="w-full flex flex-col gap-6 items-center" id="love-meter">
+<h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm text-center">My Love For You</h2>
+<div class="w-full max-w-3xl glass-panel p-8 rounded-3xl flex flex-col items-center gap-4 breathing-glow">
+<div class="w-full progress-container bg-surface-container shadow-inner h-6 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary opacity-20 animate-pulse"></div>
+<div class="progress-bar bg-gradient-to-r from-primary to-primary-fixed h-full relative" style="width: 100%;">
+<div class="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-r from-transparent to-white/50 animate-[shimmer_2s_infinite]"></div>
+</div>
+</div>
+<div class="font-headline-md text-primary animate-pulse">Infinite %</div>
+</div>
+</section>
+
+<section class="w-full flex flex-col gap-10" id="gallery">
+  <div class="text-center space-y-2">
+    <h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm">Our Cute Memories</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant italic">Polaroids of our perfect moments</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-[1050px] mx-auto p-4 w-full justify-items-center">
+    
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[-3deg] hover:rotate-[-1deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[4deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img01.jpg" alt="Memory 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Little princess from day one. 💕"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[4deg] hover:rotate-[1deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 mt-6 md:mt-0 breathing-glow">
+      <div class="tape rotate-[-3deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img02.jpg" alt="Memory 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Sunshine in human form. ☀️"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[-2deg] hover:rotate-[0deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[2deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img03.jpg" alt="Memory 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"My beautiful sunflower. 🌻"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[3deg] hover:rotate-[1deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[-2deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img04.jpg" alt="Memory 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Silly faces and happy places. 😘"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[-4deg] hover:rotate-[-1deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 mt-6 md:mt-0 breathing-glow">
+      <div class="tape rotate-[3deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img05.jpg" alt="Memory 5" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Big hugs and cozy vibes. 🧸"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[2deg] hover:rotate-[0deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[-4deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img06.jpg" alt="Memory 6" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Mehndi days and perfect smiles. ✨"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[-3deg] hover:rotate-[0deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[3deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img07.jpg" alt="Memory 7" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Us against the world. ❤️"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[4deg] hover:rotate-[1deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 mt-6 md:mt-0 breathing-glow">
+      <div class="tape rotate-[-2deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img08.jpg" alt="Memory 8" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Always stealing the show. 🌟"</p>
+    </div>
+
+    <div class="w-full max-w-[320px] bg-white p-5 pb-8 flex flex-col items-center justify-between snap-center rotate-[-2deg] hover:rotate-[0deg] hover:scale-105 hover:shadow-2xl hover:z-20 transition-all duration-500 relative shadow-[0_10px_30px_rgba(0,0,0,0.1)] border border-gray-100 breathing-glow">
+      <div class="tape rotate-[4deg]"></div>
+      <div class="w-full aspect-square bg-surface-container-high mb-6 flex items-center justify-center overflow-hidden shadow-inner relative group">
+        <img src="img09.jpg" alt="Memory 9" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+      </div>
+      <p class="font-label-sm text-base text-on-surface-variant text-center" style="font-family: Caveat, cursive, sans-serif;">"Shopping dates and mirror selfies. 📸"</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="w-full flex flex-col gap-10 items-center relative py-12" id="timeline">
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm">Our Story</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">Every moment led me to you</p>
+</div>
+<div class="relative w-full max-w-4xl border-l-4 border-primary-fixed/50 py-8 px-4 md:px-12 space-y-12 ml-6 md:ml-0">
+<div class="relative group">
+<div class="absolute -left-[27px] md:-left-[59px] w-12 h-12 bg-white rounded-full border-4 border-primary-fixed flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition-transform z-10">✨</div>
+<div class="glass-panel p-6 rounded-2xl ml-4 md:ml-0 shadow-md group-hover:-translate-y-1 transition-transform breathing-glow">
+<h3 class="font-headline-md text-xl text-primary">The Day We Met</h3>
+<p class="font-body-md text-on-surface-variant mt-2">The stars aligned perfectly, as if the universe itself wanted our paths to cross. In that moment, everything felt magical, calm, and beautiful. It was the kind of feeling I never wanted to end.</p>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -left-[27px] md:-left-[59px] w-12 h-12 bg-white rounded-full border-4 border-primary-fixed flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition-transform z-10">💖</div>
+<div class="glass-panel p-6 rounded-2xl ml-4 md:ml-0 shadow-md group-hover:-translate-y-1 transition-transform breathing-glow">
+<h3 class="font-headline-md text-xl text-primary">When I first saw you.</h3>
+<p class="font-body-md text-on-surface-variant mt-2">When I first saw you, you looked so beautiful that my heart stopped for a moment. That day, I decided you were the most beautiful girl in the world.</p>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -left-[27px] md:-left-[59px] w-12 h-12 bg-white rounded-full border-4 border-primary-fixed flex items-center justify-center text-xl shadow-lg group-hover:scale-110 transition-transform z-10">🎂</div>
+<div class="glass-panel p-6 rounded-2xl ml-4 md:ml-0 shadow-md group-hover:-translate-y-1 transition-transform breathing-glow">
+<h3 class="font-headline-md text-xl text-primary">Today</h3>
+<p class="font-body-md text-on-surface-variant mt-2">I’m celebrating my favorite person — the one who brings happiness into my life without even trying. Your smile, your voice, and your presence make every day feel warmer and brighter. I’m really grateful that you exist, and I hope this day becomes as beautiful and special as you are.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full flex flex-col gap-10 items-center relative" id="love-notes">
+<div class="absolute inset-0 bg-gradient-to-r from-primary-fixed/10 to-secondary-fixed/10 rounded-[3rem] -z-10 blur-2xl"></div>
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm">Reasons Why I Love You</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-5xl">
+<div class="glass-panel p-10 rounded-[2rem] flex flex-col gap-6 items-center text-center hover:bg-white/40 transition-all duration-500 hover:-translate-y-2 border-white/60 shadow-[0_8px_30px_rgba(255,217,226,0.3)] hover:shadow-[0_15px_40px_rgba(255,217,226,0.5)] group relative overflow-hidden breathing-glow">
+<div class="absolute top-4 right-4 text-primary/30 opacity-0 group-hover:opacity-100 transition-opacity animate-float">💖</div>
+<span class="material-symbols-outlined text-5xl text-primary drop-shadow-md group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<p class="font-body-lg text-body-lg text-on-surface">Your smile makes everything feel peaceful.</p>
+</div>
+<div class="glass-panel p-10 rounded-[2rem] flex flex-col gap-6 items-center text-center hover:bg-white/40 transition-all duration-500 hover:-translate-y-2 translate-y-4 md:translate-y-8 border-white/60 shadow-[0_8px_30px_rgba(255,217,226,0.3)] hover:shadow-[0_15px_40px_rgba(255,217,226,0.5)] group relative overflow-hidden breathing-glow">
+<div class="absolute top-4 left-4 text-primary/30 opacity-0 group-hover:opacity-100 transition-opacity animate-float">✨</div>
+<span class="material-symbols-outlined text-5xl text-primary drop-shadow-md group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">star</span>
+<p class="font-body-lg text-body-lg text-on-surface">You light up the darkest rooms.</p>
+</div>
+<div class="glass-panel p-10 rounded-[2rem] flex flex-col gap-6 items-center text-center hover:bg-white/40 transition-all duration-500 hover:-translate-y-2 border-white/60 shadow-[0_8px_30px_rgba(255,217,226,0.3)] hover:shadow-[0_15px_40px_rgba(255,217,226,0.5)] group relative overflow-hidden breathing-glow">
+<div class="absolute bottom-4 right-4 text-primary/30 opacity-0 group-hover:opacity-100 transition-opacity animate-float">💕</div>
+<span class="material-symbols-outlined text-5xl text-primary drop-shadow-md group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<p class="font-body-lg text-body-lg text-on-surface">Every day feels like magic with you.</p>
+</div>
+</div>
+</section>
+<section class="w-full flex flex-col gap-10 items-center relative py-12">
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm">Open When...</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">Letters for every mood</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-4xl">
+<div class="glass-panel p-6 rounded-xl flex flex-col items-center gap-3 cursor-pointer hover:-translate-y-2 transition-transform hover:shadow-xl breathing-glow w-48 animate-float">
+<span class="material-symbols-outlined text-4xl text-primary">mail</span>
+<span class="font-label-sm text-center">Open When You're Sad</span>
+</div>
+<div class="glass-panel p-6 rounded-xl flex flex-col items-center gap-3 cursor-pointer hover:-translate-y-2 transition-transform hover:shadow-xl breathing-glow w-48 animate-float" style="animation-delay: 0.5s;">
+<span class="material-symbols-outlined text-4xl text-primary">mail</span>
+<span class="font-label-sm text-center">Open When You Miss Me</span>
+</div>
+<div class="glass-panel p-6 rounded-xl flex flex-col items-center gap-3 cursor-pointer hover:-translate-y-2 transition-transform hover:shadow-xl breathing-glow w-48 animate-float" style="animation-delay: 1s;">
+<span class="material-symbols-outlined text-4xl text-primary">mail</span>
+<span class="font-label-sm text-center">Open When You Need A Hug</span>
+</div>
+</div>
+</section>
+<section class="w-full flex flex-col gap-10 items-center relative py-12">
+<div class="w-full max-w-4xl glass-panel paper-texture p-8 md:p-12 rounded-3xl shadow-2xl relative rotate-1 breathing-glow">
+<div class="tape rotate-[-2deg] top-[-10px] left-10"></div>
+<h2 class="font-headline-md text-primary mb-6" style="font-family: Caveat, cursive;">Dearest  Ashmeera!</h2>
+<div class="font-body-lg text-on-surface-variant leading-loose writing-anim text-xl md:text-2xl" style="font-family: Caveat, cursive;"><p>hey… baby,<br>happy birthday again, my princess. ❤️</p><p>you know something?<br>out of all the people in this world, you are still the most beautiful girl my eyes have ever seen. not just your face… but your smile, your voice, your little habits, your anger, your care — everything about you feels special to me. you are like my hidden gem, the kind of person people search their whole life for and still never find.</p><p>maybe this sounds a little cheesy, but every single word is true.<br>when i look at you, i don’t just see a girl… i see my peace, my comfort, my happiness, and honestly, a part of my future too.</p><p>i want to love you in every condition.<br>on your happy days, on your sad days, on the days when you overthink, and even on the days when you feel hard to love. i want to stay. i want to make you smile again and again until you forget every reason to be sad.</p><p>i don’t want unnecessary fights anymore.<br>i want us to understand each other, protect each other, and solve every problem together. your problems are not just yours anymore… let me carry them with you. let me be the person you can always come back to after a long, tiring day.</p><p>and honestly…<br>if loving you means fighting the whole world, then i would still choose you every single time.</p><p>i don’t know what the future holds for us. maybe life will test us, maybe things will become difficult sometimes, but if you truly want me beside you, i promise i will never stop trying for us. never.</p><p>this birthday, i don’t have anything more precious to give you than my heart, my loyalty, my time, and every promise i’m making to you tonight.</p><p>i promise i’ll protect you.<br>i promise i’ll take care of you.<br>i promise i’ll stay honest with you.<br>and i promise i’ll keep choosing you, again and again, no matter how hard life gets.</p><p>because baby…<br>you are not just “someone” to me.</p><p>you are the girl my heart feels safe with.<br>the girl who makes my bad days softer.<br>the girl whose notification can still make me smile like an idiot.</p><p>and one more thing…<br>if beauty had a face, it would probably get insecure after seeing you. ❤️</p><p>so today, on your birthday, i just want one thing from you —<br>keep smiling, okay? because your smile honestly feels prettier than every star in the sky.</p><p>happy birthday once again, my love.<br>and thank you for existing. ❤️</p></div>
+</div>
+</section>
+
+<section class="w-full flex flex-col gap-10 items-center relative py-12" id="our-song">
+<div class="text-center">
+<h2 class="font-headline-md text-headline-md text-primary drop-shadow-sm">Song Dedicated To You</h2>
+</div>
+<div class="glass-panel p-8 rounded-3xl flex flex-col md:flex-row items-center gap-8 max-w-2xl breathing-glow cursor-pointer hover:scale-[1.02] transition-transform duration-300 w-full" id="music-player-card">
+  
+  <div class="w-32 h-32 rounded-full flex items-center justify-center border-4 border-white shadow-lg overflow-hidden relative shrink-0" id="vinyl-record">
+    <div class="absolute inset-0 bg-gradient-to-tr from-gray-900 via-gray-800 to-black rounded-full"></div>
+    <div class="absolute inset-2 border border-gray-700 rounded-full rounded-full opacity-50"></div>
+    <div class="absolute inset-4 border border-gray-700 rounded-full rounded-full opacity-50"></div>
+    <div class="absolute inset-6 border border-gray-700 rounded-full rounded-full opacity-50"></div>
+    <div class="w-12 h-12 bg-primary rounded-full z-10 relative border-2 border-white flex items-center justify-center">
+      <div class="w-3 h-3 bg-white rounded-full"></div>
+    </div>
+  </div>
+
+  <div class="flex flex-col gap-4 text-center md:text-left flex-grow">
+    <h3 class="font-headline-md text-2xl text-primary">Until I Found You</h3>
+    <p class="font-body-md text-on-surface-variant -mt-2">Stephen Sanchez</p>
+    
+    <div class="flex items-center justify-center md:justify-start gap-4 text-primary mt-2">
+      <button id="play-pause-btn" class="bg-primary text-white rounded-full w-12 h-12 shadow-md hover:scale-110 transition-transform flex items-center justify-center shrink-0">
+         <span class="material-symbols-outlined" id="play-icon" style="font-variation-settings: 'FILL' 1; font-size: 28px;">play_arrow</span>
+      </button>
+      
+      <div class="flex items-end gap-1 h-8 music-bars" id="music-bars">
+        <span class="w-1.5 h-2 bg-primary rounded-t-sm"></span>
+        <span class="w-1.5 h-2 bg-primary rounded-t-sm"></span>
+        <span class="w-1.5 h-2 bg-primary rounded-t-sm"></span>
+        <span class="w-1.5 h-2 bg-primary rounded-t-sm"></span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<section class="w-full min-h-[60vh] flex flex-col items-center justify-center relative py-12 my-12 overflow-hidden rounded-[3rem] shadow-[0_20px_50px_rgba(120,85,94,0.15)] border-2 border-white/50 cursor-crosshair preserve-3d group transition-shadow duration-700 hover:shadow-[0_20px_70px_rgba(255,217,226,0.6)]" id="dreamscape-world" style="perspective: 1000px;">
+  
+  <div class="absolute inset-0 bg-gradient-to-br from-primary-fixed/60 via-secondary-fixed/40 to-tertiary-fixed/40 animate-pulse pointer-events-none"></div>
+  
+  <div class="absolute inset-0 opacity-30 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==')] animate-[particle-drift_20s_linear_infinite] pointer-events-none"></div>
+
+  <div class="parallax-layer w-full h-full flex flex-col items-center justify-center pointer-events-none">
+    
+    <div class="absolute top-[15%] left-[20%] text-6xl opacity-60 animate-float-slow">☁️</div>
+    <div class="absolute top-[25%] right-[15%] text-5xl opacity-40 animate-float" style="animation-direction: reverse;">☁️</div>
+    <div class="absolute bottom-[20%] left-[10%] text-4xl animate-float">🦋</div>
+    <div class="absolute top-[40%] right-[10%] text-3xl animate-float-slow">✨</div>
+
+    <div class="relative z-10 flex flex-col items-center animate-float-slow group-hover:scale-110 transition-transform duration-700">
+      <div class="text-8xl drop-shadow-[0_20px_30px_rgba(120,85,94,0.5)]">🏰</div>
+      <div class="w-32 h-6 bg-primary/30 rounded-[100%] blur-md mt-2"></div>
+    </div>
+
+    <div class="relative z-20 text-center mt-10 glass-panel p-8 rounded-3xl breathing-glow max-w-lg mx-4 bg-white/30 backdrop-blur-md">
+      <h2 class="font-headline-lg text-primary drop-shadow-lg text-4xl">Our Dreamscape</h2>
+      <p class="font-body-md text-on-surface-variant mt-3 italic" style="font-family: Caveat, cursive; font-size: 24px;">
+        "In life, we have this beautiful world. In dreams, we have forever."
+      </p>
+      <p class="font-label-sm text-primary-fixed-variant mt-6 tracking-widest uppercase animate-pulse font-bold">
+        Move around to explore & click to plant magic ✨
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="w-full flex flex-col items-center py-16" id="virtual-hug">
+<button class="group relative px-12 py-6 bg-gradient-to-r from-primary-fixed to-primary text-white rounded-full shadow-[0_0_40px_rgba(255,217,226,0.6)] hover:shadow-[0_0_60px_rgba(255,217,226,0.8)] transition-all duration-500 border-2 border-white/80 hover:scale-110 overflow-hidden" id="hug-btn">
+<div class="absolute inset-0 bg-white/40 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<span class="relative font-headline-md text-2xl tracking-wide flex items-center gap-3 drop-shadow-md">
+      Send a Virtual Hug & Kiss 🤗💋
+    </span>
+</button>
+</section>
+<section class="w-full min-h-[90vh] flex flex-col items-center justify-center text-center rounded-[3rem] overflow-hidden relative starry-night p-12 shadow-2xl mt-8" id="surprise">
+<div class="absolute inset-0" id="stars-container"></div>
+<div class="absolute inset-0" id="lanterns-container"></div>
+<div class="absolute top-10 right-20 w-48 h-48 rounded-full bg-white/90 shadow-[0_0_150px_rgba(255,255,255,1)] opacity-90 blur-[2px] animate-pulse"></div>
+<div class="relative z-10 flex flex-col items-center gap-8 glass-panel !bg-white/10 !border-white/20 p-12 rounded-[2rem] max-w-4xl backdrop-blur-3xl breathing-glow">
+<div class="text-7xl animate-float drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]">💙💖</div>
+<h2 class="font-headline-lg text-4xl md:text-6xl text-white drop-shadow-[0_2px_15px_rgba(0,0,0,0.6)] leading-tight">Our Happily Ever After</h2>
+<p class="font-body-lg text-white/90 text-xl md:text-3xl mt-4 font-light italic" style="font-family: Caveat, cursive;">
+  "No matter how big the universe is… my favorite place will always be beside you 💕"
+</p>
+</div>
+</section>
+</main>
+<footer class="w-full py-base bg-white/20 backdrop-blur-3xl border-t border-white/60 shadow-[0_-10px_40px_rgba(120,85,94,0.08)] relative z-50 mt-12">
+<div class="flex flex-col items-center justify-center gap-6 py-10 w-full max-w-7xl mx-auto px-gutter">
+<div class="font-headline-md text-headline-md text-primary italic drop-shadow-sm">Happy Bday Ashmeera</div>
+<div class="flex gap-8 items-center">
+<a class="font-label-sm text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors cursor-pointer hover:scale-105" href="#">Our Song</a>
+<a class="font-label-sm text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors cursor-pointer hover:scale-105" href="#">Privacy Policy</a>
+<a class="font-label-sm text-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors cursor-pointer hover:scale-105" href="#">Surprise Replay</a>
+</div>
+<p class="font-label-sm text-sm text-primary/80 tracking-widest uppercase mt-4">
+        Created with Magic & Love • Forever Yours
+      </p>
+</div>
+</footer>
+<div class="fixed inset-0 z-[100] flex items-center justify-center pointer-events-none opacity-0 bg-black/80 backdrop-blur-sm hidden" id="magical-overlay">
+<div class="relative z-10 text-center max-w-4xl px-4 flex flex-col items-center">
+<div class="hidden w-full" id="magic-message-container">
+<h2 class="font-headline-lg text-4xl md:text-6xl text-white drop-shadow-[0_0_20px_rgba(255,217,226,0.8)] inline-block typewriter-text text-center md:text-left">
+        You Are My Favorite Person In This Entire Universe 💕
+      </h2>
+</div>
+</div>
+<div class="absolute inset-0 overflow-hidden" id="confetti-container"></div>
+</div>
+<div class="fixed inset-0 z-[110] bg-primary/20 pointer-events-none opacity-0 transition-opacity duration-1000 hidden backdrop-blur-sm flex items-center justify-center" id="hug-overlay">
+<div class="text-9xl animate-[pulse_1s_ease-in-out_infinite] drop-shadow-[0_0_50px_rgba(255,217,226,1)]">🤗💖💋</div>
+</div>
+
+<script>
+  // Loading Screen Logic
+  window.addEventListener('load', () => {
+    const loadingScreen = document.getElementById('loading-screen');
+    const progressBar = document.getElementById('loading-progress');
+    
+    // Simulate loading progress
+    setTimeout(() => { progressBar.style.width = '30%'; }, 500);
+    setTimeout(() => { progressBar.style.width = '70%'; }, 1200);
+    setTimeout(() => { 
+      progressBar.style.width = '100%'; 
+      setTimeout(() => {
+        loadingScreen.classList.add('hidden-loading');
+      }, 500);
+    }, 2000);
+  });
+
+  // Cursor Heart Trail
+  document.addEventListener('mousemove', function(e) {
+    if(Math.random() > 0.9) { // Don't spawn on every single move
+      const heart = document.createElement('div');
+      heart.className = 'cursor-heart';
+      heart.innerHTML = '💖';
+      heart.style.left = e.clientX + 'px';
+      heart.style.top = e.clientY + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 1000);
+    }
+  });
+
+  // Parallax Scroll Effect
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    document.body.style.backgroundPositionY = -(scrolled * 0.1) + 'px';
+  });
+
+  // --- AUDIO PLAYER LOGIC ---
+  const bgMusic = document.getElementById('bg-music');
+  const playPauseBtn = document.getElementById('play-pause-btn');
+  const playIcon = document.getElementById('play-icon');
+  const vinylRecord = document.getElementById('vinyl-record');
+  const musicBars = document.getElementById('music-bars');
+  const navMusicBtn = document.getElementById('nav-music-btn');
+  const navMusicBtnMobile = document.getElementById('nav-music-btn-mobile');
+  const musicPlayerCard = document.getElementById('music-player-card');
+
+  let isPlaying = false;
+
+  function toggleMusic() {
+    if (isPlaying) {
+      bgMusic.pause();
+      playIcon.textContent = 'play_arrow';
+      vinylRecord.classList.remove('vinyl-spin');
+      musicBars.classList.remove('playing');
+    } else {
+      bgMusic.play();
+      playIcon.textContent = 'pause';
+      vinylRecord.classList.add('vinyl-spin');
+      musicBars.classList.add('playing');
+    }
+    isPlaying = !isPlaying;
+  }
+
+  // Click card or button to play/pause
+  if(musicPlayerCard) {
+    musicPlayerCard.addEventListener('click', toggleMusic);
+  }
+  if(playPauseBtn) {
+    playPauseBtn.addEventListener('click', (e) => {
+      e.stopPropagation(); // Prevents double firing from the card click
+      toggleMusic();
+    });
+  }
+  if(navMusicBtn) {
+    navMusicBtn.addEventListener('click', toggleMusic);
+  }
+  if(navMusicBtnMobile) {
+    navMusicBtnMobile.addEventListener('click', toggleMusic);
+  }
+
+  // Update button if song finishes naturally
+  bgMusic.addEventListener('ended', () => {
+    isPlaying = false;
+    playIcon.textContent = 'play_arrow';
+    vinylRecord.classList.remove('vinyl-spin');
+    musicBars.classList.remove('playing');
+  });
+  // -------------------------
+
+  // Add stars to finale section
+  const starsContainer = document.getElementById('stars-container');
+  if(starsContainer) {
+    for (let i = 0; i < 70; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.width = Math.random() * 3 + 'px';
+      star.style.height = star.style.width;
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 2 + 's';
+      star.style.animationDuration = (Math.random() * 2 + 1) + 's';
+      starsContainer.appendChild(star);
+    }
+  }
+
+  // Add lanterns to finale section
+  const lanternsContainer = document.getElementById('lanterns-container');
+  if(lanternsContainer) {
+    for (let i = 0; i < 20; i++) {
+      const lantern = document.createElement('div');
+      lantern.className = 'lantern';
+      lantern.style.left = Math.random() * 100 + '%';
+      lantern.style.animationDelay = Math.random() * 10 + 's';
+      lantern.style.animationDuration = (Math.random() * 10 + 15) + 's';
+      lantern.style.transform = `scale(${Math.random() * 0.5 + 0.5})`;
+      lanternsContainer.appendChild(lantern);
+    }
+  }
+
+  // Blow Candles Animation
+  const btn = document.getElementById('blow-candles-btn');
+  const overlay = document.getElementById('magical-overlay');
+  const messageContainer = document.getElementById('magic-message-container');
+  const confettiContainer = document.getElementById('confetti-container');
+
+  if(btn) {
+    btn.addEventListener('click', () => {
+      // Dim screen and show overlay
+      document.body.style.backgroundColor = '#1a1a1a';
+      overlay.classList.remove('hidden');
+      
+      // Simulate smoke rising from the center
+      for(let i=0; i<5; i++) {
+        const smoke = document.createElement('div');
+        smoke.className = 'smoke';
+        smoke.style.left = `calc(50% + ${(Math.random()-0.5)*100}px)`;
+        smoke.style.top = `calc(50% + ${(Math.random()-0.5)*50}px)`;
+        smoke.style.animationDelay = `${i * 0.2}s`;
+        overlay.appendChild(smoke);
+        setTimeout(() => smoke.remove(), 3000);
+      }
+
+      setTimeout(() => {
+        overlay.style.opacity = '1';
+        
+        // Confetti burst
+        for (let i = 0; i < 100; i++) {
+          const confetti = document.createElement('div');
+          confetti.innerHTML = Math.random() > 0.5 ? '💕' : '✨';
+          confetti.style.position = 'absolute';
+          confetti.style.left = '50%';
+          confetti.style.top = '50%';
+          confetti.style.fontSize = (Math.random() * 20 + 10) + 'px';
+          confetti.style.pointerEvents = 'none';
+          
+          const angle = Math.random() * Math.PI * 2;
+          const velocity = 100 + Math.random() * 200;
+          const tx = Math.cos(angle) * velocity;
+          const ty = Math.sin(angle) * velocity - 100; // slight upward bias
+          
+          confetti.animate([
+            { transform: 'translate(-50%, -50%) scale(0)', opacity: 1 },
+            { transform: `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px)) scale(1.5) rotate(${Math.random()*360}deg)`, opacity: 0.8, offset: 0.6 },
+            { transform: `translate(calc(-50% + ${tx*1.5}px), calc(-50% + ${ty*1.5 + 200}px)) scale(1) rotate(${Math.random()*720}deg)`, opacity: 0 }
+          ], {
+            duration: 2000 + Math.random() * 1000,
+            easing: 'cubic-bezier(0.25, 1, 0.5, 1)',
+            fill: 'forwards'
+          });
+          
+          confettiContainer.appendChild(confetti);
+        }
+
+        // Show typing text
+        setTimeout(() => {
+          messageContainer.classList.remove('hidden');
+        }, 1000);
+
+        // Reset after a while
+        setTimeout(() => {
+          overlay.style.opacity = '0';
+          document.body.style.backgroundColor = '';
+          setTimeout(() => {
+            overlay.classList.add('hidden');
+            messageContainer.classList.add('hidden');
+            confettiContainer.innerHTML = '';
+          }, 2000);
+        }, 8000);
+
+      }, 500);
+    });
+  }
+
+  // Virtual Hug Animation
+  const hugBtn = document.getElementById('hug-btn');
+  const hugOverlay = document.getElementById('hug-overlay');
+
+  if(hugBtn) {
+    hugBtn.addEventListener('click', () => {
+      hugOverlay.classList.remove('hidden');
+      // Force reflow
+      void hugOverlay.offsetWidth;
+      hugOverlay.style.opacity = '1';
+      
+      // Zoom effect on body
+      document.body.style.transform = 'scale(1.02)';
+      document.body.style.transition = 'transform 1s ease';
+
+      setTimeout(() => {
+        hugOverlay.style.opacity = '0';
+        document.body.style.transform = 'scale(1)';
+        setTimeout(() => {
+          hugOverlay.classList.add('hidden');
+        }, 1000);
+      }, 3000);
+    });
+  }
+
+  // --- 3D Dreamscape & Magic Dust Logic ---
+  const dreamscape = document.getElementById('dreamscape-world');
+  if (dreamscape) {
+    let bounds;
+    
+    // Recalculate bounds on hover to ensure smooth 3D tracking
+    dreamscape.addEventListener('mouseenter', () => {
+      bounds = dreamscape.getBoundingClientRect();
+      dreamscape.style.transition = 'transform 0.1s ease-out, box-shadow 0.7s ease';
+    });
+
+    // Handle 3D Parallax Tilt and Magic Dust Trail (Desktop)
+    dreamscape.addEventListener('mousemove', (e) => {
+      if (!bounds) bounds = dreamscape.getBoundingClientRect();
+      
+      const mouseX = e.clientX - bounds.left;
+      const mouseY = e.clientY - bounds.top;
+      
+      // Calculate 3D rotation (max 10 degrees tilt)
+      const xRotation = ((mouseY - bounds.height / 2) / bounds.height) * -20;
+      const yRotation = ((mouseX - bounds.width / 2) / bounds.width) * 20;
+      
+      dreamscape.style.transform = `rotateX(${xRotation}deg) rotateY(${yRotation}deg) scale3d(1.02, 1.02, 1.02)`;
+
+      // Spawn continuous magic dust trail
+      if (Math.random() > 0.4) { // Throttle slightly for performance
+        const dust = document.createElement('div');
+        dust.className = 'magic-dust';
+        
+        const colors = ['#ffd1dc', '#cee7f0', '#ffffff', '#e7bbc6', '#ffd9e2'];
+        dust.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        
+        const size = Math.random() * 8 + 4;
+        dust.style.width = size + 'px';
+        dust.style.height = size + 'px';
+        dust.style.boxShadow = `0 0 ${size * 2}px ${dust.style.backgroundColor}`;
+        
+        dust.style.left = (mouseX - size/2) + 'px';
+        dust.style.top = (mouseY - size/2) + 'px';
+        
+        dreamscape.appendChild(dust);
+        setTimeout(() => dust.remove(), 1000);
+      }
+    });
+
+    // Handle 3D Parallax Tilt and Magic Dust Trail (Mobile Touch)
+    dreamscape.addEventListener('touchmove', (e) => {
+      if (!bounds) bounds = dreamscape.getBoundingClientRect();
+      const touch = e.touches[0];
+      const mouseX = touch.clientX - bounds.left;
+      const mouseY = touch.clientY - bounds.top;
+      
+      const xRotation = ((mouseY - bounds.height / 2) / bounds.height) * -20;
+      const yRotation = ((mouseX - bounds.width / 2) / bounds.width) * 20;
+      
+      dreamscape.style.transform = `rotateX(${xRotation}deg) rotateY(${yRotation}deg) scale3d(1.02, 1.02, 1.02)`;
+
+      if (Math.random() > 0.4) { 
+        const dust = document.createElement('div');
+        dust.className = 'magic-dust';
+        
+        const colors = ['#ffd1dc', '#cee7f0', '#ffffff', '#e7bbc6', '#ffd9e2'];
+        dust.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        
+        const size = Math.random() * 8 + 4;
+        dust.style.width = size + 'px';
+        dust.style.height = size + 'px';
+        dust.style.boxShadow = `0 0 ${size * 2}px ${dust.style.backgroundColor}`;
+        
+        dust.style.left = (mouseX - size/2) + 'px';
+        dust.style.top = (mouseY - size/2) + 'px';
+        
+        dreamscape.appendChild(dust);
+        setTimeout(() => dust.remove(), 1000);
+      }
+    }, { passive: true });
+
+    // Reset tilt when leaving the section
+    dreamscape.addEventListener('mouseleave', () => {
+      dreamscape.style.transition = 'transform 0.8s cubic-bezier(0.25, 1, 0.5, 1)';
+      dreamscape.style.transform = `rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+    });
+    dreamscape.addEventListener('touchend', () => {
+      dreamscape.style.transition = 'transform 0.8s cubic-bezier(0.25, 1, 0.5, 1)';
+      dreamscape.style.transform = `rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+    });
+
+    // Click to plant larger magic emojis (Keep previous functionality)
+    dreamscape.addEventListener('click', function(e) {
+      if (!bounds) bounds = dreamscape.getBoundingClientRect();
+      const x = e.clientX - bounds.left;
+      const y = e.clientY - bounds.top;
+
+      const elements = ['🌸', '✨', '🦋', '💖', '🌷', '🫧', '🍄'];
+      const randomEl = elements[Math.floor(Math.random() * elements.length)];
+      
+      const magic = document.createElement('div');
+      magic.innerHTML = randomEl;
+      magic.style.position = 'absolute';
+      magic.style.left = (x - 20) + 'px';
+      magic.style.top = (y - 20) + 'px';
+      magic.style.fontSize = '40px';
+      magic.style.pointerEvents = 'none';
+      magic.style.zIndex = '50';
+      magic.style.filter = 'drop-shadow(0 0 15px rgba(255,255,255,0.9))';
+      magic.style.animation = 'float-away 2s ease-out forwards';
+      
+      // Add ripple
+      const ripple = document.createElement('div');
+      ripple.style.position = 'absolute';
+      ripple.style.left = (x - 30) + 'px';
+      ripple.style.top = (y - 30) + 'px';
+      ripple.style.width = '60px';
+      ripple.style.height = '60px';
+      ripple.style.border = '3px solid rgba(255, 217, 226, 0.9)';
+      ripple.style.borderRadius = '50%';
+      ripple.style.pointerEvents = 'none';
+      ripple.style.zIndex = '49';
+      
+      ripple.animate([
+        { transform: 'scale(0.2)', opacity: 1 },
+        { transform: 'scale(4)', opacity: 0 }
+      ], { duration: 1000, easing: 'ease-out' });
+
+      dreamscape.appendChild(magic);
+      dreamscape.appendChild(ripple);
+
+      setTimeout(() => {
+        magic.remove();
+        ripple.remove();
+      }, 2000);
+    });
+  }
+</script>
+
+</body></html>
